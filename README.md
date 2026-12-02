@@ -1,2 +1,2 @@
-# devops_mark
-to calcluate mark
+#objective
+about project
